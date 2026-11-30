@@ -56,7 +56,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 178
+Total configs: 205
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -64,16 +64,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 00:13:51 Full test results for 178 configurations have also been saved to work/speed.csv
-🎉 00:13:51 Test run finished. Found 136 working configs (out of 178).
-ℹ️  00:13:51 42 not passed: 26 proxy-protocol, 7 http-timeout, 4 tls-reset, 3 tls-timeout, 2 config
-🎉 00:13:51 Results have been saved to work/speed.csv
+🎉 08:21:53 Full test results for 205 configurations have also been saved to work/speed.csv
+🎉 08:21:53 Test run finished. Found 124 working configs (out of 205).
+ℹ️  08:21:53 81 not passed: 49 proxy-protocol, 20 http-timeout, 6 tls-reset, 3 tls-timeout, 2 config, 1 proxy-auth
+🎉 08:21:53 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-179 work/speed.csv
+206 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHNXA2d3c0bzY3SEI=@108.181.9.202:443#c55,passed,,,108.181.0.177,46,200,946.30725,609.68677,US,46,8,1,1,cloudflare.com=ok(46ms),0,0,0,0,0,LAX,off,
-ss://YWVzLTI1Ni1nY206Z2oxK1hLdWxLVjBubXc2SVRoY2tPa2tKaDVEU003K0M=@45.207.207.25:443#c15,passed,,,45.207.207.25,73,200,27.32088,27.32442,US,73,9,1,1,cloudflare.com=ok(73ms),0,0,0,0,0,LAX,off,
-vless://2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60@179.254.94.184:443?security=reality&encryption=none&pbk=q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=e6052385636f0700#c56,passed,,reality,179.254.94.184,91,200,198.08397,191.99498,US,90,9,1,1,cloudflare.com=ok(91ms),0,0,0,0,0,LAX,off,
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#c62,passed,,,156.146.38.169,49,200,669.25696,298.4958,US,49,16,1,1,cloudflare.com=ok(49ms),0,0,0,0,0,DFW,off,
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ=@108.181.88.2:443#c72,passed,,,199.71.214.201,67,200,694.6214,318.65002,US,67,21,1,1,cloudflare.com=ok(67ms),0,0,0,0,0,DFW,off,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.125.120:19999#c84,passed,,,66.163.125.120,112,200,236.02937,99.59722,US,112,37,1,1,cloudflare.com=ok(112ms),0,0,0,0,0,MIA,off,
 каталога ~/.xray-knife нет
