@@ -1,20 +1,28 @@
 {
- "count": 2,
+ "count": 3,
  "servers": [
   {
-   "name": "Германия 1",
-   "host": "185.229.9.157",
-   "port": 12319,
+   "name": "Франция 1",
+   "host": "45.67.215.204",
+   "port": 443,
    "protocol": "vless",
-   "latency_ms": 125,
-   "mbps": 0.2
+   "latency_ms": 9,
+   "mbps": 0.0
   },
   {
    "name": "Россия 1",
-   "host": "185.86.147.184",
-   "port": 10490,
+   "host": "45.80.69.225",
+   "port": 443,
    "protocol": "vless",
-   "latency_ms": 203,
+   "latency_ms": 191,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 2",
+   "host": "136.234.9.17",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 205,
    "mbps": 0.0
   }
  ]
