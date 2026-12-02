@@ -56,7 +56,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 267
+Total configs: 243
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -64,16 +64,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 11:49:07 Full test results for 267 configurations have also been saved to work/speed.csv
-🎉 11:49:07 Test run finished. Found 180 working configs (out of 267).
-ℹ️  11:49:07 87 not passed: 45 proxy-protocol, 25 http-timeout, 7 config, 6 tls-timeout, 4 tls-reset
-🎉 11:49:07 Results have been saved to work/speed.csv
+🎉 10:51:36 Full test results for 243 configurations have also been saved to work/speed.csv
+🎉 10:51:36 Test run finished. Found 125 working configs (out of 243).
+ℹ️  10:51:36 118 not passed: 64 proxy-protocol, 23 http-timeout, 22 tls-timeout, 5 config, 2 tls-reset, 1 tcp-timeout, 1 timeout
+🎉 10:51:36 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-268 work/speed.csv
+244 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#c53,passed,,,156.146.38.170,40,200,774.5914,144.93085,US,40,11,1,1,cloudflare.com=ok(40ms),0,0,0,0,0,DFW,off,
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#c72,passed,,,156.146.38.169,47,200,574.92755,376.50308,US,47,13,1,1,cloudflare.com=ok(47ms),0,0,0,0,0,DFW,off,
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.168:443#c64,passed,,,156.146.38.168,51,200,821.10693,393.15237,US,50,15,1,1,cloudflare.com=ok(51ms),0,0,0,0,0,DFW,off,
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#c69,passed,,,15.204.246.108,70,200,61.84842,61.31762,US,70,3,1,1,cloudflare.com=ok(70ms),0,0,0,0,0,IAD,off,
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@184.107.106.77:8388#c88,passed,,,184.107.106.77,81,200,129.8108,220.98318,CA,80,14,1,1,cloudflare.com=ok(81ms),0,0,0,0,0,EWR,off,
+vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?fp=chrome&path=/&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#c91,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,reality,66.70.179.198,109,200,0,109.608246,CA,109,15,1,1,cloudflare.com=ok(109ms),0,0,0,0,0,YYZ,off,
 каталога ~/.xray-knife нет
