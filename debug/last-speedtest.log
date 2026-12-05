@@ -56,7 +56,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 221
+Total configs: 228
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -64,16 +64,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 17:57:56 Full test results for 221 configurations have also been saved to work/speed.csv
-🎉 17:57:56 Test run finished. Found 103 working configs (out of 221).
-ℹ️  17:57:56 118 not passed: 66 proxy-protocol, 19 http-timeout, 17 tls-timeout, 9 config, 7 tls-reset
-🎉 17:57:56 Results have been saved to work/speed.csv
+🎉 00:58:08 Full test results for 228 configurations have also been saved to work/speed.csv
+🎉 00:58:08 Test run finished. Found 120 working configs (out of 228).
+ℹ️  00:58:08 108 not passed: 55 proxy-protocol, 19 http-timeout, 19 tls-timeout, 9 config, 4 tls-reset, 2 tcp-timeout
+🎉 00:58:08 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-222 work/speed.csv
+229 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ=@108.181.88.2:443#c69,passed,,,199.71.214.201,156,200,524.08,260.22,US,156,16,1,1,cloudflare.com=ok(156ms),0,0,0,0,0,STL,off,
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?encryption=none&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#c79,passed,,reality,45.144.112.55,292,200,270.47702,75.82735,US,292,30,1,1,cloudflare.com=ok(292ms),0,0,0,0,0,EWR,off,
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#c68,passed,,,15.204.233.41,318,200,43.968685,17.15853,US,318,30,1,1,cloudflare.com=ok(318ms),0,0,0,0,0,IAD,off,
+vless://327b1113-049e-4256-8d72-8815643dbb65@148.135.86.162:10000?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=addons.mozilla.org&fp=chrome&security=reality&pbk=DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU&sid=a1b2c3d4#c79,passed,,reality,148.135.86.162,58,200,612.22455,50.985874,US,57,9,1,1,cloudflare.com=ok(58ms),0,0,0,0,0,LAX,off,
+vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&sid=96c3071ad2ae0e73&type=tcp&headerType=none#c68,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,reality,192.255.149.219,74,200,0,401.51447,US,74,8,1,1,cloudflare.com=ok(74ms),0,0,0,0,0,LAX,off,
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?security=tls&type=ws&path=%2F&host=farsnewsir.pages.dev&packetEncoding=xudp&sni=farsnewsir.pages.dev&fp=firefox&encryption=none#c71,passed,"speedtest_download_failed: Get ""https://speed.cloudflare.com/__down?bytes=10000000"": EOF; speedtest_upload_failed: Post ""https://speed.cloudflare.com/__up"": EOF",tls,104.28.158.203,132,200,0,0,US,132,8,1,1,cloudflare.com=ok(132ms),0,0,0,0,0,LAX,off,
 каталога ~/.xray-knife нет
