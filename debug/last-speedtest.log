@@ -56,8 +56,8 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-ℹ️  17:06:46 Semantic dedup removed 1 duplicate config link(s) (same connection). Testing 220 unique configs.
-Total configs: 220
+ℹ️  23:20:43 Semantic dedup removed 1 duplicate config link(s) (same connection). Testing 195 unique configs.
+Total configs: 195
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -65,16 +65,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 17:08:31 Full test results for 220 configurations have also been saved to work/speed.csv
-🎉 17:08:31 Test run finished. Found 119 working configs (out of 220).
-ℹ️  17:08:31 101 not passed: 45 proxy-protocol, 24 http-timeout, 18 tls-timeout, 7 config, 7 tls-reset
-🎉 17:08:31 Results have been saved to work/speed.csv
+🎉 23:22:15 Full test results for 195 configurations have also been saved to work/speed.csv
+🎉 23:22:15 Test run finished. Found 134 working configs (out of 195).
+ℹ️  23:22:15 61 not passed: 32 proxy-protocol, 14 http-timeout, 7 config, 6 tls-timeout, 2 tls-reset
+🎉 23:22:15 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-221 work/speed.csv
+196 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#c64,passed,,,185.230.230.142,15,200,31.800152,153.36797,US,15,1,1,1,cloudflare.com=ok(15ms),0,0,0,0,0,IAD,off,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.107.226.140:19999#c63,passed,,,38.107.226.140,18,200,545.6583,457.36816,US,18,1,1,1,cloudflare.com=ok(18ms),0,0,0,0,0,IAD,off,
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#c84,passed,,,40.160.86.43,22,200,1923.5737,452.60773,US,22,3,1,1,cloudflare.com=ok(22ms),0,0,0,0,0,IAD,off,
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=fuck.rkn&fp=chrome&security=reality&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01#c77,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,reality,2604:2dc0:200:26db::,46,200,0,543.2575,US,46,6,1,1,cloudflare.com=ok(46ms),0,0,0,0,0,SEA,off,
+vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486#c82,passed,,reality,38.145.220.193,119,200,225.04097,269.97598,US,119,26,1,1,cloudflare.com=ok(119ms),0,0,0,0,0,LAX,off,
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#c83,passed,,,173.244.56.6,167,200,197.88031,176.38611,US,167,39,1,1,cloudflare.com=ok(167ms),0,0,0,0,0,LAX,off,
 каталога ~/.xray-knife нет
