@@ -68,16 +68,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 01:11:39 Full test results for 239 configurations have also been saved to work/speed.csv
-🎉 01:11:39 Test run finished. Found 130 working configs (out of 239).
-ℹ️  01:11:39 109 not passed: 62 proxy-protocol, 25 http-timeout, 12 tls-timeout, 5 config, 3 tls-reset, 1 tcp-timeout, 1 tls-cert
-🎉 01:11:39 Results have been saved to work/speed.csv
+🎉 12:24:37 Full test results for 239 configurations have also been saved to work/speed.csv
+🎉 12:24:37 Test run finished. Found 106 working configs (out of 239).
+ℹ️  12:24:37 133 not passed: 68 proxy-protocol, 31 http-timeout, 23 tls-timeout, 5 config, 3 tls-reset, 2 tcp-refused, 1 tcp-timeout
+🎉 12:24:37 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
 240 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=fuck.rkn&fp=chrome&security=reality&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01#c62,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,reality,2604:2dc0:200:26db::,46,200,0,361.02557,US,45,6,1,1,cloudflare.com=ok(46ms),0,0,0,0,0,SEA,off,,,0,0,
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=fuck.rkn&fp=chrome&security=reality&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&sid=01#c61,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,reality,2604:2dc0:200:26d8::,48,200,0,124.135826,US,46,6,1,1,cloudflare.com=ok(48ms),0,0,0,0,0,SEA,off,,,0,0,
-vless://2b181a3a-c001-4145-845a-5d43a43837d5@104.17.148.111:2053?type=ws&security=tls&fp=firefox&host=vpn-1fj.pages.dev#c68,passed,"speedtest_download_failed: Get ""https://speed.cloudflare.com/__down?bytes=10000000"": context deadline exceeded; speedtest_upload_failed: Post ""https://speed.cloudflare.com/__up"": context deadline exceeded",tls,104.28.157.222,251,200,0,0,US,251,6,1,1,cloudflare.com=ok(251ms),0,0,0,0,0,SJC,off,,,0,0,
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@192.99.151.230:8388#c89,passed,,,192.99.151.230,224,200,136.37424,93.48464,CA,223,65,1,1,cloudflare.com=ok(224ms),0,0,0,0,0,YYZ,off,,,0,0,
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#c98,passed,,,8.216.9.15,311,200,0.61207736,0.46774215,JP,311,99,1,1,cloudflare.com=ok(311ms),0,0,0,0,0,NRT,off,,,0,0,
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555#c96,passed,,,8.216.10.204,311,200,0.3678193,0.23305477,JP,311,99,1,1,cloudflare.com=ok(311ms),0,0,0,0,0,NRT,off,,,0,0,
 каталога ~/.xray-knife нет
