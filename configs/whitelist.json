@@ -1,104 +1,144 @@
 {
- "count": 19,
+ "count": 20,
  "servers": [
   {
    "name": "Нидерланды 1",
-   "host": "201.34.142.108",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 129,
-   "mbps": 70.1
-  },
-  {
-   "name": "Литва 1",
-   "host": "157.22.192.234",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 125,
-   "mbps": 66.5
-  },
-  {
-   "name": "Нидерланды 2",
    "host": "91.132.190.191",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 124,
-   "mbps": 63.0
-  },
-  {
-   "name": "Финляндия 1",
-   "host": "80.66.79.170",
-   "port": 14443,
-   "protocol": "vless",
-   "latency_ms": 133,
-   "mbps": 61.4
-  },
-  {
-   "name": "Россия 1",
-   "host": "185.86.145.118",
-   "port": 2053,
-   "protocol": "vless",
-   "latency_ms": 136,
-   "mbps": 60.6
+   "latency_ms": 129,
+   "mbps": 66.9
   },
   {
    "name": "Германия 1",
    "host": "45.8.146.172",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 123,
-   "mbps": 0.4
+   "latency_ms": 130,
+   "mbps": 66.3
+  },
+  {
+   "name": "Россия 1",
+   "host": "185.86.145.118",
+   "port": 2053,
+   "protocol": "vless",
+   "latency_ms": 127,
+   "mbps": 65.7
   },
   {
    "name": "Россия 2",
-   "host": "185.178.208.167",
+   "host": "46.243.234.230",
+   "port": 2053,
+   "protocol": "vless",
+   "latency_ms": 121,
+   "mbps": 65.4
+  },
+  {
+   "name": "Литва 1",
+   "host": "157.22.192.234",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 88,
-   "mbps": 0.0
+   "latency_ms": 127,
+   "mbps": 65.0
+  },
+  {
+   "name": "Германия 2",
+   "host": "212.109.218.189",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 128,
+   "mbps": 64.8
+  },
+  {
+   "name": "Япония 1",
+   "host": "188.120.225.85",
+   "port": 41448,
+   "protocol": "vless",
+   "latency_ms": 127,
+   "mbps": 31.9
   },
   {
    "name": "Россия 3",
-   "host": "188.68.220.238",
+   "host": "185.178.208.167",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 87,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 4",
+   "host": "188.225.27.89",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 112,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 5",
+   "host": "5.159.100.72",
    "port": 443,
    "protocol": "vless",
    "latency_ms": 116,
    "mbps": 0.0
   },
   {
-   "name": "Россия 4",
+   "name": "Россия 6",
+   "host": "188.68.220.238",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 117,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 7",
    "host": "45.131.41.209",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 119,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 8",
+   "host": "46.243.232.100",
+   "port": 2096,
+   "protocol": "vless",
+   "latency_ms": 120,
+   "mbps": 0.0
+  },
+  {
+   "name": "Нидерланды 2",
+   "host": "201.34.142.108",
    "port": 443,
    "protocol": "vless",
    "latency_ms": 120,
    "mbps": 0.0
   },
   {
-   "name": "Россия 5",
-   "host": "188.225.27.89",
+   "name": "Россия 9",
+   "host": "46.243.232.100",
+   "port": 2083,
+   "protocol": "vless",
+   "latency_ms": 120,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 10",
+   "host": "31.76.65.68",
    "port": 443,
+   "protocol": "vless",
+   "latency_ms": 120,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 11",
+   "host": "80.66.79.170",
+   "port": 14443,
    "protocol": "vless",
    "latency_ms": 121,
    "mbps": 0.0
   },
   {
-   "name": "Россия 6",
-   "host": "5.159.100.72",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 124,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 7",
-   "host": "212.109.218.189",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 124,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 8",
+   "name": "Россия 12",
    "host": "147.45.175.81",
    "port": 443,
    "protocol": "vless",
@@ -106,49 +146,17 @@
    "mbps": 0.0
   },
   {
-   "name": "Россия 9",
-   "host": "46.243.234.230",
-   "port": 2053,
-   "protocol": "vless",
-   "latency_ms": 126,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 10",
-   "host": "188.120.225.85",
-   "port": 41448,
-   "protocol": "vless",
-   "latency_ms": 126,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 11",
-   "host": "138.16.160.132",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 126,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 12",
-   "host": "31.76.65.68",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 126,
-   "mbps": 0.0
-  },
-  {
    "name": "Россия 13",
-   "host": "46.243.232.100",
-   "port": 2083,
+   "host": "109.196.102.70",
+   "port": 443,
    "protocol": "vless",
-   "latency_ms": 127,
+   "latency_ms": 126,
    "mbps": 0.0
   },
   {
    "name": "Россия 14",
-   "host": "138.16.185.27",
-   "port": 443,
+   "host": "80.85.155.172",
+   "port": 41449,
    "protocol": "vless",
    "latency_ms": 127,
    "mbps": 0.0
