@@ -3,42 +3,42 @@
  "servers": [
   {
    "name": "Россия 1",
-   "host": "31.177.111.156",
-   "port": 443,
+   "host": "185.86.145.118",
+   "port": 2053,
    "protocol": "vless",
-   "latency_ms": 195,
-   "mbps": 0.0
+   "latency_ms": 145,
+   "mbps": 56.1
   },
   {
    "name": "Россия 2",
-   "host": "185.105.91.243",
+   "host": "188.225.27.132",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 121,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 3",
+   "host": "185.86.145.118",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 138,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 4",
+   "host": "45.150.36.56",
    "port": 443,
    "protocol": "vless",
    "latency_ms": 207,
    "mbps": 0.0
   },
   {
-   "name": "Россия 3",
-   "host": "136.234.21.171",
-   "port": 58556,
-   "protocol": "vless",
-   "latency_ms": 386,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 4",
-   "host": "185.86.145.118",
-   "port": 2053,
-   "protocol": "vless",
-   "latency_ms": 1284,
-   "mbps": 0.0
-  },
-  {
    "name": "Россия 5",
-   "host": "185.86.145.118",
+   "host": "195.2.78.181",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 1294,
+   "latency_ms": 1286,
    "mbps": 0.0
   }
  ]
