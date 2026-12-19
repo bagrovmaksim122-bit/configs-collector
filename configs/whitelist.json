@@ -1,28 +1,28 @@
 {
- "count": 11,
+ "count": 10,
  "servers": [
   {
    "name": "Россия 1",
-   "host": "185.86.145.118",
-   "port": 2053,
-   "protocol": "vless",
-   "latency_ms": 140,
-   "mbps": 61.9
-  },
-  {
-   "name": "Россия 2",
    "host": "45.128.131.14",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 32,
+   "latency_ms": 74,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 2",
+   "host": "189.74.117.35",
+   "port": 443,
+   "protocol": "vless",
+   "latency_ms": 151,
    "mbps": 0.0
   },
   {
    "name": "Россия 3",
-   "host": "189.74.117.35",
+   "host": "189.74.114.91",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 86,
+   "latency_ms": 159,
    "mbps": 0.0
   },
   {
@@ -30,31 +30,31 @@
    "host": "189.74.114.114",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 86,
+   "latency_ms": 161,
    "mbps": 0.0
   },
   {
    "name": "Россия 5",
-   "host": "189.74.114.91",
+   "host": "189.74.118.10",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 86,
+   "latency_ms": 167,
    "mbps": 0.0
   },
   {
    "name": "Россия 6",
-   "host": "189.74.118.10",
+   "host": "189.74.116.70",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 98,
+   "latency_ms": 172,
    "mbps": 0.0
   },
   {
    "name": "Россия 7",
-   "host": "189.74.116.70",
-   "port": 443,
+   "host": "94.141.162.76",
+   "port": 4443,
    "protocol": "vless",
-   "latency_ms": 103,
+   "latency_ms": 179,
    "mbps": 0.0
   },
   {
@@ -62,27 +62,19 @@
    "host": "185.86.145.118",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 126,
+   "latency_ms": 232,
    "mbps": 0.0
   },
   {
    "name": "Россия 9",
-   "host": "94.141.162.76",
-   "port": 4443,
+   "host": "185.86.145.118",
+   "port": 2053,
    "protocol": "vless",
-   "latency_ms": 129,
+   "latency_ms": 232,
    "mbps": 0.0
   },
   {
    "name": "Россия 10",
-   "host": "195.2.78.181",
-   "port": 443,
-   "protocol": "vless",
-   "latency_ms": 132,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 11",
    "host": "189.74.114.211",
    "port": 54183,
    "protocol": "hysteria2",
