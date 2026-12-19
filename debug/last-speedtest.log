@@ -60,7 +60,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 229
+Total configs: 255
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -68,17 +68,17 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-2026/12/19 07:54:14 protocol error: received DATA after END_STREAM
-🎉 07:54:36 Full test results for 229 configurations have also been saved to work/speed.csv
-🎉 07:54:36 Test run finished. Found 145 working configs (out of 229).
-ℹ️  07:54:36 84 not passed: 59 proxy-protocol, 13 http-timeout, 7 config, 3 tls-reset, 1 proxy-auth, 1 tls-timeout
-🎉 07:54:36 Results have been saved to work/speed.csv
+2026/12/19 14:09:47 protocol error: received DATA after END_STREAM
+🎉 14:10:40 Full test results for 255 configurations have also been saved to work/speed.csv
+🎉 14:10:40 Test run finished. Found 183 working configs (out of 255).
+ℹ️  14:10:40 72 not passed: 42 proxy-protocol, 17 http-timeout, 5 config, 4 tls-reset, 4 tls-timeout
+🎉 14:10:40 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-230 work/speed.csv
+256 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.171:19999#c60,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,198.1.233.168,181,200,0,75.74215,CA,181,56,1,1,cloudflare.com=ok(181ms),0,0,0,0,0,YYZ,off,,,0,0,
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445?type=tcp&headerType=none#c61,passed,,,51.222.12.127,276,200,59.682137,13.933334,CA,276,65,1,1,cloudflare.com=ok(276ms),0,0,0,0,0,YYZ,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.18:19999#c66,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,136.176.200.141,283,200,0,66.70806,JP,283,93,1,1,cloudflare.com=ok(283ms),0,0,0,0,0,NRT,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.143:19999#c24,passed,,,172.111.38.143,57,200,299.44272,8.633463,US,55,10,1,1,cloudflare.com=ok(57ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.129:19999#c22,passed,,,172.111.38.129,58,200,278.135,180.76855,US,58,17,1,1,cloudflare.com=ok(58ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.107.226.111:19999#c42,passed,,,38.107.226.111,59,200,377.49866,63.717056,US,58,19,1,1,cloudflare.com=ok(59ms),0,0,0,0,0,IAD,off,,,0,0,
 каталога ~/.xray-knife нет
