@@ -2,11 +2,19 @@
  "count": 3,
  "servers": [
   {
+   "name": "Нидерланды 1",
+   "host": "153.80.254.27",
+   "port": 22260,
+   "protocol": "vless",
+   "latency_ms": 224,
+   "mbps": 0.6
+  },
+  {
    "name": "Россия 1",
    "host": "193.233.91.18",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 116,
+   "latency_ms": 175,
    "mbps": 0.0
   },
   {
@@ -14,15 +22,7 @@
    "host": "176.108.244.50",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 133,
-   "mbps": 0.0
-  },
-  {
-   "name": "Россия 3",
-   "host": "153.80.254.27",
-   "port": 22260,
-   "protocol": "vless",
-   "latency_ms": 163,
+   "latency_ms": 198,
    "mbps": 0.0
   }
  ]
