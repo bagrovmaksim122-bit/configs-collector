@@ -60,7 +60,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 71
+Total configs: 70
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -68,16 +68,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 17:16:32 Full test results for 71 configurations have also been saved to work/speed.csv
-🎉 17:16:32 Test run finished. Found 50 working configs (out of 71).
-ℹ️  17:16:32 21 not passed: 9 proxy-protocol, 7 http-timeout, 2 proxy-auth, 1 config, 1 tls-reset, 1 tls-timeout
-🎉 17:16:32 Results have been saved to work/speed.csv
+🎉 21:58:16 Full test results for 70 configurations have also been saved to work/speed.csv
+🎉 21:58:16 Test run finished. Found 60 working configs (out of 70).
+ℹ️  21:58:16 10 not passed: 5 proxy-protocol, 2 http-timeout, 1 config, 1 tls-reset, 1 tls-timeout
+🎉 21:58:16 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-72 work/speed.csv
+71 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@140.150.199.18:19999#c20,passed,,,2605:c000:401a:6::2,66,200,387.30695,219.7397,US,66,14,1,1,cloudflare.com=ok(66ms),0,0,0,0,0,STL,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@140.150.199.34:19999#c18,passed,,,2605:c000:401a:a::2,69,200,228.21918,193.57271,US,68,14,1,1,cloudflare.com=ok(69ms),0,0,0,0,0,STL,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@140.150.199.50:19999#c21,passed,,,2605:c000:401a:e::2,69,200,142.94385,71.56309,US,69,16,1,1,cloudflare.com=ok(69ms),0,0,0,0,0,STL,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.202.49.98:19999#c32,passed,,,142.202.49.98,58,200,286.58673,82.94696,US,58,6,1,1,cloudflare.com=ok(58ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.202.49.80:19999#c21,passed,,,142.202.49.80,58,200,260.3511,98.26912,US,58,5,1,1,cloudflare.com=ok(58ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.202.49.103:19999#c22,passed,,,142.202.49.103,58,200,233.1691,33.736668,US,58,5,1,1,cloudflare.com=ok(58ms),0,0,0,0,0,IAD,off,,,0,0,
 каталога ~/.xray-knife нет
