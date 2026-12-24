@@ -60,24 +60,10 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 238
-Thread count: 50
-Maximum delay: 5000ms
-Speed test: true
-IP info: true
-Insecure TLS: false
-Test url: https://cloudflare.com/cdn-cgi/trace
-Output file: work/speed.csv
-🎉 17:45:01 Full test results for 238 configurations have also been saved to work/speed.csv
-🎉 17:45:01 Test run finished. Found 167 working configs (out of 238).
-ℹ️  17:45:01 71 not passed: 40 proxy-protocol, 19 http-timeout, 4 config, 4 tls-timeout, 3 tls-reset, 1 proxy-auth
-🎉 17:45:01 Results have been saved to work/speed.csv
+Error: work/candidates.txt: no entries found
 =========== попытка 2: без флагов вывода ===========
+Error: work/candidates.txt: no entries found
+Базы /home/runner/.xray-knife/xray-knife.db нет — замер, похоже, вообще не запускался.
 =========== что получилось ===========
-239 work/speed.csv
+результата замера нет
 --- заголовок и три строки ---
-link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.122.130.27:19999#c54,passed,,,185.122.131.24,43,200,726.59326,458.0838,US,43,11,1,1,cloudflare.com=ok(43ms),0,0,0,0,0,SJC,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.122.130.9:19999#c53,passed,,,185.122.131.6,46,200,914.7593,492.45074,US,46,9,1,1,cloudflare.com=ok(46ms),0,0,0,0,0,SJC,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.122.130.18:19999#c52,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,185.122.131.15,50,200,0,415.68063,US,50,11,1,1,cloudflare.com=ok(50ms),0,0,0,0,0,SJC,off,,,0,0,
-каталога ~/.xray-knife нет
