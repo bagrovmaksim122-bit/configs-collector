@@ -1,12 +1,12 @@
 {
- "count": 2,
+ "count": 3,
  "servers": [
   {
    "name": "Россия 1",
-   "host": "185.149.240.133",
+   "host": "194.226.1.242",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 160,
+   "latency_ms": 123,
    "mbps": 0.0
   },
   {
@@ -14,7 +14,15 @@
    "host": "153.79.180.173",
    "port": 443,
    "protocol": "vless",
-   "latency_ms": 170,
+   "latency_ms": 134,
+   "mbps": 0.0
+  },
+  {
+   "name": "Россия 3",
+   "host": "189.74.114.183",
+   "port": 54183,
+   "protocol": "hysteria2",
+   "latency_ms": 9999,
    "mbps": 0.0
   }
  ]
