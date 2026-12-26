@@ -60,10 +60,24 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Error: work/candidates.txt: no entries found
+Total configs: 232
+Thread count: 50
+Maximum delay: 5000ms
+Speed test: true
+IP info: true
+Insecure TLS: false
+Test url: https://cloudflare.com/cdn-cgi/trace
+Output file: work/speed.csv
+🎉 09:57:18 Full test results for 232 configurations have also been saved to work/speed.csv
+🎉 09:57:18 Test run finished. Found 143 working configs (out of 232).
+ℹ️  09:57:18 89 not passed: 67 proxy-protocol, 13 http-timeout, 3 tls-reset, 2 config, 2 proxy-auth, 2 tls-timeout
+🎉 09:57:18 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
-Error: work/candidates.txt: no entries found
-Базы /home/runner/.xray-knife/xray-knife.db нет — замер, похоже, вообще не запускался.
 =========== что получилось ===========
-результата замера нет
+233 work/speed.csv
 --- заголовок и три строки ---
+link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.16.9:19999#c69,passed,,,158.173.17.6,58,200,480.00125,392.19016,CA,58,16,1,1,cloudflare.com=ok(58ms),0,0,0,0,0,YYZ,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.133:19999#c21,passed,,,172.111.38.133,59,200,254.59299,398.79785,US,59,17,1,1,cloudflare.com=ok(59ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.117:19999#c18,passed,,,23.154.136.117,71,200,598.3936,252.1933,US,67,12,1,1,cloudflare.com=ok(71ms),0,0,0,0,0,IAD,off,,,0,0,
+каталога ~/.xray-knife нет
