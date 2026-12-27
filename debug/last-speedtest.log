@@ -60,7 +60,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 163
+Total configs: 146
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -68,16 +68,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 19:46:33 Full test results for 163 configurations have also been saved to work/speed.csv
-🎉 19:46:33 Test run finished. Found 100 working configs (out of 163).
-ℹ️  19:46:33 63 not passed: 30 proxy-protocol, 28 http-timeout, 2 tls-reset, 2 tls-timeout, 1 config
-🎉 19:46:33 Results have been saved to work/speed.csv
+🎉 23:52:16 Full test results for 146 configurations have also been saved to work/speed.csv
+🎉 23:52:16 Test run finished. Found 106 working configs (out of 146).
+ℹ️  23:52:16 40 not passed: 19 proxy-protocol, 15 http-timeout, 4 config, 2 tls-reset
+🎉 23:52:16 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-164 work/speed.csv
+147 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.129.242:443?security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=firefox&type=ws&host=joyfuller-altruists.quick-cdn.net&path=%2Fws#c57,passed,speedtest_download_failed: unexpected status 403 Forbidden; speedtest_upload_failed: unexpected status 403 Forbidden,tls,23.191.200.204,143,200,0,0,US,143,16,1,1,cloudflare.com=ok(143ms),0,0,0,0,0,MCI,off,,,0,0,
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.1.242:443?security=tls&sni=anecdotal-part.video-streams.org&fp=firefox&type=ws&host=anecdotal-part.video-streams.org&path=%2Fws#c56,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,tls,23.191.200.205,148,200,0,285.13925,US,148,14,1,1,cloudflare.com=ok(148ms),0,0,0,0,0,MCI,off,,,0,0,
-vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?path=/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws93-89e0.ir-learn.com#c60,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,tls,2600:1f11:cab:b600:f1f2:82:3d39:6ff2,166,200,0,171.28235,CA,166,31,1,1,cloudflare.com=ok(166ms),0,0,0,0,0,YUL,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#c42,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,45.86.51.142,55,200,0,923.6703,US,55,2,1,1,cloudflare.com=ok(55ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.161:19999#c43,passed,speedtest_download_failed: unexpected status 403 Forbidden; speedtest_upload_failed: unexpected status 403 Forbidden,,172.111.38.161,59,200,0,0,US,54,2,1,1,cloudflare.com=ok(59ms),0,0,0,0,0,IAD,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.130:19999#c44,passed,speedtest_download_failed: unexpected status 403 Forbidden; speedtest_upload_failed: unexpected status 403 Forbidden,,172.111.38.130,88,200,0,0,US,87,5,1,1,cloudflare.com=ok(88ms),0,0,0,0,0,IAD,off,,,0,0,
 каталога ~/.xray-knife нет
