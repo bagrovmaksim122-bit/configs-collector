@@ -60,7 +60,7 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 191
+Total configs: 197
 Thread count: 50
 Maximum delay: 5000ms
 Speed test: true
@@ -68,16 +68,16 @@ IP info: true
 Insecure TLS: false
 Test url: https://cloudflare.com/cdn-cgi/trace
 Output file: work/speed.csv
-🎉 20:53:57 Full test results for 191 configurations have also been saved to work/speed.csv
-🎉 20:53:57 Test run finished. Found 136 working configs (out of 191).
-ℹ️  20:53:57 55 not passed: 33 proxy-protocol, 14 http-timeout, 3 tls-reset, 3 tls-timeout, 2 config
-🎉 20:53:57 Results have been saved to work/speed.csv
+🎉 00:46:56 Full test results for 197 configurations have also been saved to work/speed.csv
+🎉 00:46:56 Test run finished. Found 147 working configs (out of 197).
+ℹ️  00:46:56 50 not passed: 34 proxy-protocol, 10 http-timeout, 3 tls-reset, 2 config, 1 tls-timeout
+🎉 00:46:56 Results have been saved to work/speed.csv
 =========== попытка 2: без флагов вывода ===========
 =========== что получилось ===========
-192 work/speed.csv
+198 work/speed.csv
 --- заголовок и три строки ---
 link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.122.130.18:19999#c55,passed,,,185.122.131.15,69,200,398.37457,356.46164,US,68,19,1,1,cloudflare.com=ok(69ms),0,0,0,0,0,SJC,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.204.92.9:19999#c54,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,185.204.92.133,77,200,0,262.33438,US,77,21,1,1,cloudflare.com=ok(77ms),0,0,0,0,0,SJC,off,,,0,0,
-vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.152.81:443?type=ws&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http/1.1&host=xx.jimobenpao.com&path=/#c50,passed,,tls,2603:c024:c00e:8e20:549f:83a5:c152:1dcd,165,200,88.834236,35.998474,US,165,8,1,1,cloudflare.com=ok(165ms),0,0,0,0,0,SJC,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.36:19999#c60,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,198.1.233.33,67,200,0,135.20276,CA,67,19,1,1,cloudflare.com=ok(67ms),0,0,0,0,0,YYZ,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#c61,passed,,,198.1.233.60,74,200,276.23206,27.220177,CA,74,22,1,1,cloudflare.com=ok(74ms),0,0,0,0,0,YYZ,off,,,0,0,
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.45:19999#c59,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,198.1.233.42,83,200,0,128.0146,CA,83,26,1,1,cloudflare.com=ok(83ms),0,0,0,0,0,YYZ,off,,,0,0,
 каталога ~/.xray-knife нет
