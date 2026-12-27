@@ -60,24 +60,10 @@ Global Flags:
       --quiet       Only print warnings and errors (no progress bars or info logs); data on stdout is unaffected
 Use "xray-knife http [command] --help" for more information about a command.
 =========== попытка 1: вывод в CSV ===========
-Total configs: 197
-Thread count: 50
-Maximum delay: 5000ms
-Speed test: true
-IP info: true
-Insecure TLS: false
-Test url: https://cloudflare.com/cdn-cgi/trace
-Output file: work/speed.csv
-🎉 00:46:56 Full test results for 197 configurations have also been saved to work/speed.csv
-🎉 00:46:56 Test run finished. Found 147 working configs (out of 197).
-ℹ️  00:46:56 50 not passed: 34 proxy-protocol, 10 http-timeout, 3 tls-reset, 2 config, 1 tls-timeout
-🎉 00:46:56 Results have been saved to work/speed.csv
+Error: work/candidates.txt: no entries found
 =========== попытка 2: без флагов вывода ===========
+Error: work/candidates.txt: no entries found
+Базы /home/runner/.xray-knife/xray-knife.db нет — замер, похоже, вообще не запускался.
 =========== что получилось ===========
-198 work/speed.csv
+результата замера нет
 --- заголовок и три строки ---
-link,status,reason,tls,ip,delay,code,download,upload,location,ttfb,connect_time,success,total,endpoints,rtt_min,rtt_avg,rtt_max,jitter,rtt_samples,colo,warp,failure_kind,carry,carry_bytes,carry_ms,carry_error
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.36:19999#c60,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,198.1.233.33,67,200,0,135.20276,CA,67,19,1,1,cloudflare.com=ok(67ms),0,0,0,0,0,YYZ,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#c61,passed,,,198.1.233.60,74,200,276.23206,27.220177,CA,74,22,1,1,cloudflare.com=ok(74ms),0,0,0,0,0,YYZ,off,,,0,0,
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.45:19999#c59,passed,speedtest_download_failed: unexpected status 429 Too Many Requests,,198.1.233.42,83,200,0,128.0146,CA,83,26,1,1,cloudflare.com=ok(83ms),0,0,0,0,0,YYZ,off,,,0,0,
-каталога ~/.xray-knife нет
